@@ -1,0 +1,1257 @@
+/* =========================================
+   1. VARIABLES Y RESET
+   ========================================= */
+:root {
+    --primary: #ff4b3a;
+    --dark: #111;
+    --light: #f4f4f4;
+    --gray: #666;
+    --white: #fff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* REGLA DE ORO: Imágenes controladas */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+/* =========================================
+   2. BARRA SUPERIOR Y HEADER
+   ========================================= */
+.topbar {
+    background: #0b0b0b;
+    color: var(--white);
+    padding: 8px 5%;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar .info,
+.topbar .social {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.topbar a:hover {
+    color: var(--primary);
+}
+
+header {
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+}
+
+.logo h1 {
+    font-size: 1.2rem;
+    line-height: 1.1;
+    color: var(--dark);
+    font-weight: 800;
+}
+
+.logo small {
+    font-size: 0.8rem;
+    color: var(--gray);
+    font-weight: normal;
+}
+
+.nav-list {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-list a {
+    font-weight: 600;
+    color: var(--dark);
+    font-size: 14px;
+}
+
+.nav-list a:hover {
+    color: var(--primary);
+}
+
+.btn-cart {
+    background: var(--primary);
+    color: var(--white);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.btn-cart:hover {
+    background: #e04332;
+}
+
+/* =========================================
+   3. HERO SLIDER
+   ========================================= */
+.hero-slider {
+    width: 100%;
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-slider .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-slider .swiper-button-next,
+.hero-slider .swiper-button-prev {
+    color: var(--white);
+}
+
+.hero-slider .swiper-pagination-bullet-active {
+    background: var(--primary);
+}
+
+/* =========================================
+   4. ESTRUCTURA DE SECCIONES
+   ========================================= */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+
+    .section-title {
+        text-align: center;
+        font-size: 2rem;
+        margin-bottom: 10px;
+        color: var(--dark);
+        font-weight: 800;
+    }
+
+    .section-subtitle {
+        text-align: center;
+        color: var(--gray);
+        margin-bottom: 50px;
+        font-size: 1.1rem;
+
+        /* Ajustes para Navbar Bootstrap */
+        .navbar-nav .nav-link:hover {
+            color: var(--primary) !important;
+        }
+
+        /* Para que el menú móvil no quede pegado a los bordes */
+        .navbar-collapse {
+            padding-top: 10px;
+        }
+    }
+
+    /* =========================================
+   5. TARJETAS DE INFORMACIÓN
+   ========================================= */
+    .grid-info {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+
+    .card-info {
+        background: var(--white);
+        padding: 30px;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card-info:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+        border-color: var(--primary);
+    }
+
+    .card-info h3 {
+        margin-bottom: 15px;
+        color: var(--dark);
+        font-size: 1.3rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .card-info h3 i {
+        color: var(--primary);
+    }
+
+    /* =========================================
+   6. SECCIÓN "COMPRA SEGÚN TU USO"
+   ========================================= */
+    .grid-needs {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .card-need {
+        position: relative;
+        border-radius: 15px;
+        overflow: hidden;
+        height: 280px;
+        display: block;
+    }
+
+    .card-need img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .card-need:hover img {
+        transform: scale(1.1);
+    }
+
+    .card-need .content {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+        color: var(--white);
+        padding: 30px 20px;
+    }
+
+    .card-need h3 {
+        margin-bottom: 5px;
+        font-size: 1.4rem;
+    }
+
+    .card-need p {
+        font-size: 0.9rem;
+        opacity: 0.9;
+    }
+
+    /* =========================================
+   7. SLIDER DE PRODUCTOS
+   ========================================= */
+    .product-slider {
+        padding: 20px 5px 50px 5px;
+    }
+
+    .card-product {
+        background: var(--white);
+        border: 1px solid #eee;
+        border-radius: 10px;
+        padding: 20px;
+        text-align: center;
+        transition: 0.3s;
+        height: auto;
+    }
+
+    .card-product:hover {
+        border-color: var(--primary);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    .card-product img {
+        height: 160px;
+        width: 100%;
+        object-fit: contain;
+        margin-bottom: 15px;
+    }
+
+    .card-product h4 {
+        font-size: 1rem;
+        margin-bottom: 5px;
+        height: 44px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .card-product .price {
+        color: var(--primary);
+        font-weight: 800;
+        font-size: 1.2rem;
+        margin-bottom: 15px;
+    }
+
+    .btn-buy {
+        display: inline-block;
+        padding: 8px 25px;
+        background: var(--dark);
+        color: var(--white);
+        border-radius: 5px;
+        font-size: 0.9rem;
+        font-weight: 600;
+    }
+
+    .btn-buy:hover {
+        background: var(--primary);
+    }
+
+    /* =========================================
+   8. MARCAS
+   ========================================= */
+    .brands-container {
+        overflow: hidden;
+        white-space: nowrap;
+        padding: 40px 0;
+        background: #fafafa;
+        border-top: 1px solid #eee;
+        border-bottom: 1px solid #eee;
+    }
+
+    .brands-scroll {
+        display: inline-block;
+        animation: scroll 25s linear infinite;
+    }
+
+    .brands-scroll img {
+        height: 40px;
+        margin: 0 40px;
+        display: inline-block;
+        filter: grayscale(100%);
+        opacity: 0.5;
+        transition: 0.3s;
+    }
+
+    .brands-scroll img:hover {
+        filter: grayscale(0%);
+        opacity: 1;
+        transform: scale(1.1);
+    }
+
+    @keyframes scroll {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+
+    /* =========================================
+   9. FOOTER
+   ========================================= */
+    footer {
+        background: var(--dark);
+        color: #ccc;
+        padding: 60px 5% 20px;
+        margin-top: 0;
+    }
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin-bottom: 40px;
+        max-width: 1200px;
+        margin: 0 auto 40px;
+    }
+
+    .footer-col h4 {
+        color: var(--white);
+        margin-bottom: 20px;
+        border-bottom: 2px solid var(--primary);
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer-col ul li a:hover {
+        color: var(--primary);
+        padding-left: 5px;
+    }
+
+    .footer-col p {
+        margin-bottom: 10px;
+        display: flex;
+        gap: 10px;
+        align-items: start;
+    }
+
+    .footer-col p i {
+        color: var(--primary);
+        margin-top: 5px;
+    }
+
+    /* =========================================
+   10. EXTRAS
+   ========================================= */
+    .whatsapp-float {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        background: #25D366;
+        color: white;
+        padding: 12px 24px;
+        border-radius: 50px;
+        font-weight: bold;
+        box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        z-index: 999;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        transition: 0.3s;
+    }
+
+    .whatsapp-float:hover {
+        transform: scale(1.05);
+    }
+
+    /* @media (max-width: 880px) {
+        .nav-list {
+            display: none;
+        } */
+
+        .header-inner {
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .topbar {
+            flex-direction: column;
+            gap: 10px;
+            text-align: center;
+        }
+
+        .topbar .info {
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .hero-slider {
+            height: 250px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+        }
+    }
+
+    /* =========================================
+   ESTILOS ADICIONALES PARA PÁGINA EQUIPOS
+   ========================================= */
+
+    /* Cuadrícula de categorías */
+    .category-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        padding: 20px 0;
+    }
+
+    /* Tarjeta de categoría individual */
+    .category-card {
+        background: var(--white);
+        border: 1px solid #eee;
+        border-radius: 15px;
+        padding: 40px 20px;
+        text-align: center;
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+    }
+
+    .category-card:hover {
+        transform: translateY(-10px);
+        border-color: var(--primary);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Contenedor del ícono o imagen */
+    .category-card .icon-container {
+        height: 100px;
+        width: 100px;
+        background: #f9f9f9;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+
+    .category-card:hover .icon-container {
+        background: #fff0ee;
+        /* Fondo rojizo suave al pasar el mouse */
+    }
+
+    .category-card .icon-container img {
+        height: 60px;
+        /* Tamaño controlado de la imagen */
+        width: auto;
+        object-fit: contain;
+    }
+
+    /* Textos */
+    .category-card h3 {
+        font-size: 1.4rem;
+        color: var(--dark);
+        margin-bottom: 10px;
+    }
+
+    .category-card p {
+        color: var(--gray);
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+    }
+
+    /* Botón falso de "Ver catálogo" */
+    .btn-link {
+        color: var(--primary);
+        font-weight: 700;
+        font-size: 0.9rem;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .category-card:hover .btn-link i {
+        transform: translateX(5px);
+        /* Flecha se mueve a la derecha */
+        transition: 0.3s;
+    }
+
+    /* =========================================
+   ESTILOS PARA PÁGINA SEGURIDAD
+   ========================================= */
+
+    .security-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+    }
+
+    .security-card {
+        background: var(--white);
+        border: 1px solid #eee;
+        border-radius: 12px;
+        padding: 35px 25px;
+        text-align: center;
+        transition: 0.3s;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Barra de color superior en la tarjeta */
+    .security-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: var(--primary);
+        transform: scaleX(0);
+        transition: 0.3s;
+        transform-origin: left;
+    }
+
+    .security-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .security-card:hover::before {
+        transform: scaleX(1);
+        /* La barra roja aparece al pasar el mouse */
+    }
+
+    /* Iconos circulares grandes */
+    .security-card .icon-box {
+        width: 80px;
+        height: 80px;
+        background: #fff5f4;
+        /* Fondo rojo muy suave */
+        color: var(--primary);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+        font-size: 2.5rem;
+        transition: 0.3s;
+    }
+
+    .security-card:hover .icon-box {
+        background: var(--primary);
+        color: var(--white);
+        transform: rotateY(360deg);
+        /* Pequeña animación de giro */
+    }
+
+    .security-card h3 {
+        margin-bottom: 15px;
+        font-size: 1.4rem;
+        color: var(--dark);
+    }
+
+    .security-card p {
+        color: var(--gray);
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+        line-height: 1.7;
+    }
+
+    /* Botón de cotizar dentro de la tarjeta */
+    .btn-security {
+        display: inline-block;
+        padding: 8px 20px;
+        border: 2px solid var(--primary);
+        color: var(--primary);
+        border-radius: 25px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        transition: 0.3s;
+    }
+
+    .btn-security:hover {
+        background: var(--primary);
+        color: var(--white);
+    }
+
+    /* =========================================
+   ESTILOS PARA PÁGINA SERVICIOS TÉCNICOS
+   ========================================= */
+
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 30px;
+    }
+
+    .service-card {
+        background: var(--white);
+        border: 1px solid #eee;
+        border-radius: 12px;
+        overflow: hidden;
+        transition: 0.3s;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .service-card:hover {
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        transform: translateY(-5px);
+        border-color: #ddd;
+    }
+
+    /* Cabecera de la tarjeta (Icono + Título) */
+    .service-header {
+        background: #fdfdfd;
+        padding: 25px;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .service-icon {
+        font-size: 2rem;
+        color: var(--primary);
+        background: #fff0ee;
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .service-header h3 {
+        font-size: 1.2rem;
+        color: var(--dark);
+        line-height: 1.2;
+    }
+
+    /* Cuerpo de la tarjeta */
+    .service-body {
+        padding: 25px;
+        flex-grow: 1;
+        /* Esto hace que las tarjetas se alineen en altura */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .service-body p {
+        color: var(--gray);
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+    }
+
+    /* Lista de tareas (Checklist) */
+    .service-list {
+        margin-bottom: 25px;
+        text-align: left;
+    }
+
+    .service-list li {
+        margin-bottom: 10px;
+        font-size: 0.9rem;
+        color: #555;
+        display: flex;
+        align-items: start;
+        gap: 10px;
+    }
+
+    .service-list li i {
+        color: #2ecc71;
+        /* Color verde para el check */
+        font-size: 1.1rem;
+        margin-top: 2px;
+    }
+
+    /* Botón de acción */
+    .btn-service {
+        text-align: center;
+        display: block;
+        width: 100%;
+        padding: 10px;
+        background: var(--dark);
+        color: var(--white);
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    .btn-service:hover {
+        background: var(--primary);
+    }
+
+    /* =========================================
+   ESTILOS PARA PÁGINA MARKETING (PRECIOS)
+   ========================================= */
+
+    .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        align-items: center;
+        /* Alinea verticalmente al centro */
+    }
+
+    .pricing-card {
+        background: var(--white);
+        border: 1px solid #eee;
+        border-radius: 15px;
+        padding: 40px 30px;
+        text-align: center;
+        position: relative;
+        transition: 0.3s;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    .pricing-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Estilo especial para el plan "Recomendado" */
+    .pricing-card.recommended {
+        border: 2px solid var(--primary);
+        transform: scale(1.05);
+        /* Un poco más grande */
+        z-index: 2;
+        box-shadow: 0 10px 25px rgba(255, 75, 58, 0.15);
+    }
+
+    .pricing-card.recommended:hover {
+        transform: scale(1.08);
+    }
+
+    /* Etiqueta de "Más Popular" */
+    .pricing-card .badge {
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: var(--primary);
+        color: var(--white);
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .price-header h3 {
+        font-size: 1.8rem;
+        color: var(--dark);
+        margin-bottom: 10px;
+    }
+
+    .price-header p {
+        color: var(--gray);
+        font-size: 0.9rem;
+        margin-bottom: 30px;
+    }
+
+    .price-list {
+        margin-bottom: 30px;
+        text-align: left;
+    }
+
+    .price-list li {
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #555;
+    }
+
+    .price-list li i {
+        color: var(--primary);
+        font-size: 1.2rem;
+    }
+
+    /* Botones de precios */
+    .btn-price {
+        display: block;
+        padding: 12px;
+        border: 2px solid var(--dark);
+        color: var(--dark);
+        border-radius: 8px;
+        font-weight: 700;
+        transition: 0.3s;
+    }
+
+    .btn-price:hover {
+        background: var(--dark);
+        color: var(--white);
+    }
+
+    .btn-price.btn-filled {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: var(--white);
+    }
+
+    .btn-price.btn-filled:hover {
+        background: #e04332;
+        /* Un rojo un poco más oscuro */
+    }
+
+    /* =========================================
+   ESTILOS PARA PÁGINA DISEÑO
+   ========================================= */
+
+    /* Tarjetas Creativas */
+    .creative-card {
+        background: var(--white);
+        border: 1px dashed var(--primary);
+        /* Borde punteado para estilo "creativo" */
+        border-radius: 15px;
+        padding: 30px;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    .creative-card:hover {
+        background: #fff5f4;
+        transform: translateY(-5px);
+    }
+
+    .creative-icon {
+        font-size: 3rem;
+        color: var(--primary);
+        margin-bottom: 20px;
+    }
+
+    .creative-card h3 {
+        margin-bottom: 10px;
+        color: var(--dark);
+    }
+
+    .creative-card p {
+        color: var(--gray);
+    }
+
+    /* Línea de Proceso (Pasos 1-2-3) */
+    .process-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .process-step {
+        text-align: center;
+        position: relative;
+        padding: 20px;
+    }
+
+    /* Círculo con el número */
+    .step-number {
+        width: 50px;
+        height: 50px;
+        background: var(--dark);
+        color: var(--white);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin: 0 auto 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .process-step h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+        color: var(--dark);
+    }
+
+    /* Conectores visuales (Líneas entre pasos) - Solo para pantallas grandes */
+    @media (min-width: 768px) {
+        .process-step::after {
+            content: '';
+            position: absolute;
+            top: 45px;
+            /* Ajuste altura de la línea */
+            right: -50%;
+            width: 100%;
+            height: 2px;
+            background: #eee;
+            z-index: -1;
+        }
+
+        /* Quitar la línea del último paso */
+        .process-step:last-child::after {
+            display: none;
+        }
+    }
+
+    /* =========================================
+   ESTILOS LIBRO DE RECLAMACIONES
+   ========================================= */
+
+    .reclamaciones-container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 40px;
+        border: 1px solid #ddd;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .reclamo-header {
+        text-align: center;
+        border-bottom: 2px solid var(--primary);
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+
+    .reclamo-header h3 {
+        font-size: 1.8rem;
+        color: var(--dark);
+        margin-bottom: 15px;
+    }
+
+    .empresa-data {
+        background: #f9f9f9;
+        padding: 15px;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        text-align: left;
+        border: 1px solid #eee;
+    }
+
+    .form-section {
+        margin-bottom: 30px;
+        border: 1px solid #ccc;
+        padding: 20px;
+        border-radius: 5px;
+    }
+
+    .form-section h4 {
+        background: #eee;
+        padding: 8px 15px;
+        margin: -20px -20px 20px -20px;
+        /* Pegar al borde */
+        border-bottom: 1px solid #ccc;
+        font-size: 1rem;
+        font-weight: 700;
+        color: #333;
+        border-radius: 5px 5px 0 0;
+    }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .full-width {
+        grid-column: 1 / -1;
+        /* Ocupa todo el ancho */
+    }
+
+    .form-group label {
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 5px;
+        color: #444;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 0.95rem;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+        border-color: var(--primary);
+        outline: none;
+    }
+
+    /* Radio buttons de producto/servicio */
+    .radio-group {
+        flex-direction: row;
+        gap: 20px;
+        align-items: center;
+        height: 100%;
+    }
+
+    .radio-group label {
+        font-weight: normal;
+        cursor: pointer;
+    }
+
+    /* Caja de Tipo de Reclamo (Importante Indecopi) */
+    .tipo-reclamo-box {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 20px;
+        background: #fff8f8;
+        padding: 15px;
+        border: 1px dashed var(--primary);
+    }
+
+    .tipo-reclamo-box .option {
+        display: flex;
+        gap: 10px;
+        align-items: start;
+        font-size: 0.9rem;
+    }
+
+    /* Botón y Footer del form */
+    .form-footer {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .check-legal {
+        display: block;
+        font-size: 0.85rem;
+        margin-bottom: 20px;
+        cursor: pointer;
+    }
+
+    .btn-enviar {
+        background: var(--dark);
+        color: #fff;
+        padding: 12px 40px;
+        border: none;
+        font-size: 1rem;
+        font-weight: bold;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-enviar:hover {
+        background: var(--primary);
+    }
+
+    /* Responsive para celular */
+    @media (max-width: 600px) {
+        .form-grid {
+            grid-template-columns: 1fr;
+            /* Todo a una columna */
+        }
+
+        .reclamaciones-container {
+            padding: 15px;
+            margin: 0 -15px;
+            /* Aprovechar ancho completo */
+            border: none;
+        }
+    }
+
+    /* =========================================
+   ESTILOS PÁGINAS LEGALES (GARANTÍA)
+   ========================================= */
+
+    .legal-content {
+        max-width: 800px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 20px;
+    }
+
+    .legal-block {
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .legal-block h3 {
+        color: var(--dark);
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+        border-left: 4px solid var(--primary);
+        padding-left: 10px;
+    }
+
+    .legal-block p,
+    .legal-block ul li {
+        color: #555;
+        font-size: 1rem;
+        margin-bottom: 10px;
+        line-height: 1.7;
+    }
+
+    .legal-block ul {
+        list-style: disc;
+        padding-left: 20px;
+    }
+
+    /* Bloque de advertencia (Exclusiones) */
+    .legal-block.warning {
+        background: #fff5f5;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px dashed #ffccc7;
+    }
+
+    .legal-block.warning ul {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    .legal-block.warning ul li i {
+        color: var(--primary);
+        margin-right: 8px;
+        font-size: 1.2rem;
+        vertical-align: middle;
+    }
+
+    /* Botón de contacto legal */
+    .legal-contact {
+        text-align: center;
+        margin-top: 40px;
+        background: #f9f9f9;
+        padding: 30px;
+        border-radius: 10px;
+    }
+
+    .btn-legal {
+        display: inline-block;
+        background: var(--dark);
+        color: #fff;
+        padding: 10px 30px;
+        border-radius: 5px;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .btn-legal:hover {
+        background: var(--primary);
+    }
+
+    /* Estilo para el enlace de ubicación en la barra superior */
+    .topbar a:hover i {
+        color: #fff !important;
+        /* El icono se pone blanco */
+    }
+
+    .topbar a:hover {
+        color: var(--primary) !important;
+        /* El texto se pone rojo */
+        text-decoration: underline;
+    }
+
+    /* =========================================
+   CORRECCIÓN LOGO BOOTSTRAP
+   ========================================= */
+.navbar-brand img {
+    height: 55px !important;  /* Altura fija */
+    width: auto !important;   /* El ancho se ajusta solo */
+    max-width: none !important; /* Evita que se estire */
+}
+
+/* Ajuste para que el texto al lado del logo se vea bien */
+.navbar-brand div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

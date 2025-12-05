@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inversiones Hasbun — Soluciones Informáticas</title>
+    <meta name="description" content="Venta y servicio de equipos informáticos en Sicuani" />
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/swiper@11.1.9/swiper-bundle.min.css" rel="stylesheet">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ec72aeb094.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="fixed-top shadow-sm">
+
+        <div class="bg-dark text-white py-1 small">
+            <div class="container d-flex justify-content-between align-items-center flex-column flex-md-row">
+                <div class="d-flex gap-3 align-items-center">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Inversiones+Hasbun+SRL+Sicuani"
+                        target="_blank"
+                        class="text-white text-decoration-none d-flex align-items-center gap-1 hover-primary">
+                        <i class="fa-solid fa-location-dot text-danger"></i> JR Garcilaso de la Vega 123
+                    </a>
+                    <span class="d-none d-md-inline">|</span>
+                    <a href="mailto:inversiones.hasbun.sicuani@gmail.com"
+                        class="text-white text-decoration-none d-none d-md-block hover-primary">
+                        inversiones.hasbun.sicuani@gmail.com
+                    </a>
+                </div>
+                <div class="d-flex gap-3 mt-1 mt-md-0">
+                    <a href="https://www.facebook.com/InversionesHasbun" target="_blank"
+                        class="text-white hover-primary"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/inversiones_hasbun/" target="_blank"
+                        class="text-white hover-primary"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@inversiones_hasbun?is_from_webapp=1&sender_device=pc"
+                        target="_blank" class="text-white hover-primary"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.linkedin.com/in/wendolyn-hasbun-butrica-1aa47322?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"
+                        class="text-white hover-primary"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-white py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.png" alt="Logo" style="height: 45px; width: auto;">
+                    <div style="line-height: 1.1;">
+                        <h1 class="h6 m-0 fw-bold text-dark">Inversiones Hasbun</h1>
+                        <small class="text-muted" style="font-size: 0.7rem;">Soluciones Informáticas</small>
+                    </div>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto align-items-center gap-3 mt-3 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link fw-bold active" href="index.html">INICIO</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="equipos.html">EQUIPOS</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="seguridad.html">SEGURIDAD</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="servicios.html">SERVICIOS</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="marketing.html">MARKETING</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="diseño.html">DISEÑO</a></li>
+                        <li class="nav-item">
+                        <li class="nav-item position-relative">
+                            <a href="#" class="btn btn-danger rounded-pill px-3 py-1 d-flex align-items-center gap-2"
+                                data-bs-toggle="modal" data-bs-target="#modalCarrito" onclick="mostrarCarrito()"> <i
+                                    class="bx bx-cart"></i> Carrito
+                                <span id="cart-count"
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark border border-white"
+                                    style="display:none; font-size: 0.7rem;">0</span>
+                            </a>
+                        </li>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+         <div class="swiper hero-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="img/carrucel_imagen1.png" alt="Soluciones Informáticas">
+                </div>
+                <div class="swiper-slide">
+                    <img src="img/carrucel_imagen2.png" alt="Soporte y Mantenimiento">
+                </div>
+                <div class="swiper-slide">
+                    <img src="img/carrucel_imagen3.png" alt="Soluciones TIC">
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            </div>
+
+            <section class="py-5 container text-center" id="inicio">
+            <h2 class="fw-bold mb-2">¿Quiénes Somos?</h2>
+            <p class="text-muted mb-5">Calidad local con mirada profesional en Sicuani.</p>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm hover-card p-4">
+                        <div class="fs-1 text-danger mb-3"><i class="fa-solid fa-users"></i></div>
+                        <h3 class="h5 fw-bold">Nosotros</h3>
+                        <p class="text-muted small">Empresa dedicada a la venta y reparación de equipos informáticos.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm hover-card p-4">
+                        <div class="fs-1 text-danger mb-3"><i class="fa-solid fa-eye"></i></div>
+                        <h3 class="h5 fw-bold">Visión</h3>
+                        <p class="text-muted small">Ser la opción Nº1 en soluciones informáticas en la región.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm hover-card p-4">
+                        <div class="fs-1 text-danger mb-3"><i class="fa-solid fa-bullseye"></i></div>
+                        <h3 class="h5 fw-bold">Misión</h3>
+                        <p class="text-muted small">Ofrecer productos de calidad para facilitar tu trabajo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h2 class="fw-bold text-center mb-5">Compra según tu necesidad</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <a href="#" class="card-need rounded-3 overflow-hidden d-block position-relative">
+                            <img src="img/empresa.jpg" alt="Empresas" class="w-100 h-100 object-fit-cover">
+                            <div class="overlay">
+                                <h3 class="h4 text-white fw-bold">Empresas</h3>
+                                <p class="text-white small m-0">Potencia tu negocio</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a href="#" class="card-need rounded-3 overflow-hidden d-block position-relative">
+                            <img src="img/gamer.jpg" alt="Gamers" class="w-100 h-100 object-fit-cover">
+                            <div class="overlay">
+                                <h3 class="h4 text-white fw-bold">Gamer</h3>
+                                <p class="text-white small m-0">Máximo rendimiento</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a href="#" class="card-need rounded-3 overflow-hidden d-block position-relative">
+                            <img src="img/estudiantes.jpg" alt="Estudiantes" class="w-100 h-100 object-fit-cover">
+                            <div class="overlay">
+                                <h3 class="h4 text-white fw-bold">Estudiantes</h3>
+                                <p class="text-white small m-0">Herramientas ideales</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 container">
+            <h2 class="fw-bold text-center mb-5">Productos Destacados</h2>
+
+            <div class="swiper product-slider pb-5">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card border hover-card text-center p-3 h-100">
+                            <img src="img/laptop.png" class="img-fluid mb-3" style="height: 150px; object-fit: contain;"
+                                alt="Laptop">
+                            <h4 class="h6 fw-bold">Laptop Gamer Asus</h4>
+                            <p class="text-danger fw-bold">S/ 3,500</p>
+                            <a href="#" class="btn btn-dark btn-sm rounded-pill w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card border hover-card text-center p-3 h-100">
+                            <img src="img/impresora.png" class="img-fluid mb-3" style="height: 150px; object-fit: contain;"
+                                alt="Impresora">
+                            <h4 class="h6 fw-bold">Impresora Epson</h4>
+                            <p class="text-danger fw-bold">S/ 850</p>
+                            <a href="#" class="btn btn-dark btn-sm rounded-pill w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card border hover-card text-center p-3 h-100">
+                            <img src="img/computadora.png" class="img-fluid mb-3"
+                                style="height: 150px; object-fit: contain;" alt="PC">
+                            <h4 class="h6 fw-bold">PC Escritorio</h4>
+                            <p class="text-danger fw-bold">S/ 2,200</p>
+                            <a href="#" class="btn btn-dark btn-sm rounded-pill w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card border hover-card text-center p-3 h-100">
+                            <img src="img/camara.png" class="img-fluid mb-3" style="height: 150px; object-fit: contain;"
+                                alt="Cámara">
+                            <h4 class="h6 fw-bold">Kit CCTV</h4>
+                            <p class="text-danger fw-bold">S/ 1,200</p>
+                            <a href="#" class="btn btn-dark btn-sm rounded-pill w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card border hover-card text-center p-3 h-100">
+                            <img src="img/laptop1.avif" class="img-fluid mb-3" style="height: 150px; object-fit: contain;"
+                                alt="Laptop">
+                            <h4 class="h6 fw-bold">Laptop Lenovo</h4>
+                            <p class="text-danger fw-bold">S/ 1,900</p>
+                            <a href="#" class="btn btn-dark btn-sm rounded-pill w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Inversiones Hasbun SRL</h5>
+                    <p class="small text-secondary">Brindamos Soluciones.</p>
+                    <p class="small"><strong>RUC:</strong> 20489990181</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Contacto</h5>
+                    <ul class="list-unstyled small text-secondary">
+                        <li><i class="fa-solid fa-phone me-2 text-danger"></i> 975927108</li>
+                        <li><i class="fa-solid fa-envelope me-2 text-danger"></i> inversiones.hasbun.sicuani@gmail.com
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Atención</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="garantia.html" class="text-secondary text-decoration-none hover-white">Garantía</a>
+                        </li>
+                        <li><a href="servicios.html" class="text-secondary text-decoration-none hover-white">Soporte</a>
+                        </li>
+                        <li><a href="libro-reclamaciones.html"
+                                class="text-secondary text-decoration-none hover-white">Libro de Reclamaciones</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Síguenos</h5>
+                    <div class="d-flex gap-3 fs-5">
+                        <a href="https://www.facebook.com/InversionesHasbun" target="_blank"
+                            class="text-secondary hover-primary"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/inversiones_hasbun/" target="_blank"
+                            class="text-secondary hover-primary"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@inversiones_hasbun?is_from_webapp=1&sender_device=pc"
+                            target="_blank" class="text-secondary hover-primary"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/in/wendolyn-hasbun-butrica-1aa47322?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"
+                            class="text-secondary hover-primary"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-4 mt-4 border-top border-secondary small text-secondary">© 2025 Inversiones
+                Hasbun SRL. Todos los derechos reservados.</div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modalCarrito" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title fw-bold"><i class="bx bxs-cart"></i> Mi Carrito</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <table class="table table-striped mb-0 align-middle">
+                        <thead class="table-light small">
+                            <tr>
+                                <th>Img</th>
+                                <th>Prod.</th>
+                                <th>Precio</th>
+                                <th>Cant.</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="lista-carrito">
+                        </tbody>
+                    </table>
+                </div>
+                <div class="modal-footer justify-content-between">
+                    <h5 class="fw-bold m-0">Total: <span id="total-carrito" class="text-danger">S/ 0.00</span></h5>
+                    <div>
+                        <button type="button" class="btn btn-outline-secondary btn-sm"
+                            data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-success btn-sm fw-bold" onclick="enviarPedidoWhatsApp()">
+                            <i class="bx bxl-whatsapp"></i> Pedir
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/51975927108"
+        class="whatsapp-float position-fixed bottom-0 end-0 m-4 btn btn-success rounded-pill fw-bold shadow"
+        target="_blank" style="z-index: 1000;">
+        <i class="fa-brands fa-whatsapp fs-5 align-middle me-1"></i> WhatsApp
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.9/swiper-bundle.min.js"></script>
+
+    <script>
+        const heroSwiper = new Swiper('.hero-slider', {
+            loop: true,
+            autoplay: { delay: 4000 },
+            pagination: { el: '.swiper-pagination', clickable: true },
+            navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+        });
+
+        const productSwiper = new Swiper('.product-slider', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            pagination: { el: '.swiper-pagination', clickable: true },
+            breakpoints: {
+                640: { slidesPerView: 2 },
+                768: { slidesPerView: 3 },
+                1024: { slidesPerView: 4 },
+            }
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+
+</html>

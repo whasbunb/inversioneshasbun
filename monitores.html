@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitores - Inversiones Hasbun</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ec72aeb094.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="fixed-top shadow-sm">
+        <div class="bg-dark text-white py-1 small">
+            <div class="container d-flex justify-content-between align-items-center flex-column flex-md-row">
+                <div class="d-flex gap-3 align-items-center">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Inversiones+Hasbun+SRL+Sicuani" target="_blank" class="text-white text-decoration-none d-flex align-items-center gap-1 hover-primary"><i class="fa-solid fa-location-dot text-danger"></i> JR Garcilaso de la Vega 123</a>
+                    <span class="d-none d-md-inline">|</span>
+                    <a href="mailto:inversiones.hasbun.sicuani@gmail.com" class="text-white text-decoration-none d-none d-md-block hover-primary">inversiones.hasbun.sicuani@gmail.com</a>
+                </div>
+                <div class="d-flex gap-3 mt-1 mt-md-0">
+                    <a href="LINK_FACEBOOK" target="_blank" class="text-white hover-primary"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="LINK_INSTAGRAM" target="_blank" class="text-white hover-primary"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="LINK_TIKTOK" target="_blank" class="text-white hover-primary"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="LINK_LINKEDIN" target="_blank" class="text-white hover-primary"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.png" alt="Logo" style="height: 45px; width: auto;">
+                    <div style="line-height: 1.1;"><h1 class="h6 m-0 fw-bold text-dark">Inversiones Hasbun</h1><small class="text-muted" style="font-size: 0.7rem;">Soluciones Informáticas</small></div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto align-items-center gap-3 mt-3 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link fw-bold" href="index.html">INICIO</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold active" href="equipos.html">EQUIPOS</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="seguridad.html">SEGURIDAD</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="servicios.html">SERVICIOS</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="marketing.html">MARKETING</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="diseño.html">DISEÑO</a></li>
+                        <li class="nav-item position-relative">
+                            <a href="#" class="btn btn-danger rounded-pill px-3 py-1 d-flex align-items-center gap-2" style="font-size: 0.9rem;" data-bs-toggle="modal" data-bs-target="#modalCarrito" onclick="mostrarCarrito()">
+                                <i class="bx bx-cart"></i> Carrito
+                                <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark border border-white" style="display:none; font-size: 0.7rem;">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="py-5 bg-light">
+        <div class="container">
+            
+            <div class="mb-5 text-center">
+                <nav aria-label="breadcrumb" class="d-flex justify-content-center">
+                    <ol class="breadcrumb small">
+                        <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-secondary">Inicio</a></li>
+                        <li class="breadcrumb-item"><a href="equipos.html" class="text-decoration-none text-secondary">Equipos</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Monitores</li>
+                    </ol>
+                </nav>
+                <h2 class="fw-bold display-6">Monitores y Pantallas</h2>
+                <p class="text-muted">Calidad de imagen para trabajo y juegos</p>
+            </div>
+
+            <ul class="nav nav-pills justify-content-center mb-5 gap-2" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active rounded-pill px-4 fw-bold shadow-sm" id="pills-hogar-tab" data-bs-toggle="pill" data-bs-target="#pills-hogar" type="button">🏠 Hogar / Oficina</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4 fw-bold shadow-sm" id="pills-gamer-tab" data-bs-toggle="pill" data-bs-target="#pills-gamer" type="button">🎮 Gamer (144Hz+)</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4 fw-bold shadow-sm" id="pills-pro-tab" data-bs-toggle="pill" data-bs-target="#pills-pro" type="button">🎨 Diseño Gráfico</button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="pills-tabContent">
+                
+                <div class="tab-pane fade show active" id="pills-hogar" role="tabpanel">
+                    <div class="alert alert-light border-start border-4 border-primary shadow-sm mb-4">
+                        <h4 class="h6 fw-bold m-0 text-primary">Ideales para teletrabajo, estudios y navegación diaria.</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm hover-card">
+                                <img src="img/imgmonitor.avif" class="card-img-top p-4" alt="Monitor Samsung" style="height: 220px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">Samsung 24" FHD</h5>
+                                    <p class="text-muted small">Bordes ultradelgados y panel IPS.</p>
+                                    <ul class="list-unstyled small text-secondary mb-3 spec-list">
+                                        <li><i class="bx bx-tv"></i> Panel IPS (Mejor color)</li>
+                                        <li><i class="bx bx-check-circle"></i> 75Hz Tasa de refresco</li>
+                                        <li><i class="bx bx-check-circle"></i> Protección visual (Eye Saver)</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <span class="h5 fw-bold text-dark mb-0">S/ 480</span>
+                                        <button class="btn btn-outline-dark rounded-pill btn-sm fw-bold" onclick="agregarAlCarrito('mon01', 'Monitor Samsung 24 IPS', 480, 'img/computadora.png')">
+                                            <i class="bx bx-cart-add"></i> Agregar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm hover-card">
+                                <img src="img/imgmonitorlg.jpg" class="card-img-top p-4" alt="Monitor LG" style="height: 220px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">LG 22" Full HD</h5>
+                                    <p class="text-muted small">Económico y compacto.</p>
+                                    <ul class="list-unstyled small text-secondary mb-3 spec-list">
+                                        <li><i class="bx bx-tv"></i> Resolución 1920x1080</li>
+                                        <li><i class="bx bx-check-circle"></i> 75Hz con FreeSync</li>
+                                        <li><i class="bx bx-check-circle"></i> HDMI y VGA</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <span class="h5 fw-bold text-dark mb-0">S/ 390</span>
+                                        <button class="btn btn-outline-dark rounded-pill btn-sm fw-bold" onclick="agregarAlCarrito('mon02', 'Monitor LG 22 FHD', 390, 'img/computadora.png')">
+                                            <i class="bx bx-cart-add"></i> Agregar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="pills-gamer" role="tabpanel">
+                    <div class="alert alert-light border-start border-4 border-danger shadow-sm mb-4">
+                        <h4 class="h6 fw-bold m-0 text-danger">Alta velocidad para Gaming Competitivo (144Hz o más).</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 border border-2 border-danger shadow hover-card">
+                                <div class="badge bg-danger position-absolute top-0 start-0 m-3">165Hz</div>
+                                <img src="img/imgmonitorgamingasus.jpg" class="card-img-top p-4" alt="Monitor Gamer" style="height: 220px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold text-danger">Asus TUF Gaming 24"</h5>
+                                    <p class="text-muted small">Fluidez extrema y 1ms de respuesta.</p>
+                                    <ul class="list-unstyled small text-secondary mb-3 spec-list">
+                                        <li><i class="bx bx-tachometer text-danger"></i> 165Hz Refresh Rate</li>
+                                        <li><i class="bx bx-time text-danger"></i> 1ms (MPRT)</li>
+                                        <li><i class="bx bx-joystick text-danger"></i> G-Sync Compatible</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <span class="h5 fw-bold text-danger mb-0">S/ 850</span>
+                                        <button class="btn btn-danger rounded-pill btn-sm fw-bold px-4" onclick="agregarAlCarrito('mon03', 'Monitor Asus TUF 165Hz', 850, 'img/computadora.png')">
+                                            Lo quiero
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm hover-card">
+                                <div class="badge bg-dark position-absolute top-0 start-0 m-3">CURVO</div>
+                                <img src="img/imgmonitgammsi.jpg" class="card-img-top p-4" alt="Monitor Curvo" style="height: 220px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">MSI Curvo 27"</h5>
+                                    <p class="text-muted small">Inmersión total en tus partidas.</p>
+                                    <ul class="list-unstyled small text-secondary mb-3 spec-list">
+                                        <li><i class="bx bx-circle"></i> Pantalla Curva 1500R</li>
+                                        <li><i class="bx bx-tachometer"></i> 170Hz Rapid IPS</li>
+                                        <li><i class="bx bx-expand"></i> 27 Pulgadas</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <span class="h5 fw-bold text-dark mb-0">S/ 1,100</span>
+                                        <button class="btn btn-outline-danger rounded-pill btn-sm fw-bold" onclick="agregarAlCarrito('mon04', 'Monitor MSI Curvo 27', 1100, 'img/computadora.png')">
+                                            <i class="bx bx-cart-add"></i> Agregar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="pills-pro" role="tabpanel">
+                    <div class="alert alert-light border-start border-4 border-dark shadow-sm mb-4">
+                        <h4 class="h6 fw-bold m-0 text-dark">Fidelidad de color y alta resolución (2K / 4K).</h4>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm hover-card">
+                                <img src="img/imgmonitorgamingmsi.jpg" class="card-img-top p-4" alt="Monitor Pro" style="height: 220px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">Dell UltraSharp 27"</h5>
+                                    <p class="text-muted small">El estándar de la industria para diseño.</p>
+                                    <ul class="list-unstyled small text-secondary mb-3 spec-list">
+                                        <li><i class="bx bx-palette text-dark"></i> 100% sRGB / Rec. 709</li>
+                                        <li><i class="bx bx-expand text-dark"></i> Resolución 2K (QHD)</li>
+                                        <li><i class="bx bx-plug text-dark"></i> USB-C Hub Integrado</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <span class="h5 fw-bold text-dark mb-0">S/ 1,900</span>
+                                        <button class="btn btn-dark rounded-pill btn-sm fw-bold px-4" onclick="agregarAlCarrito('mon05', 'Monitor Dell UltraSharp', 1900, 'img/computadora.png')">
+                                            Cotizar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Hasbun</h5>
+                    <p class="small text-secondary">Soluciones integrales.</p>
+                    <p class="small"><strong>RUC:</strong> 20489990181</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Contacto</h5>
+                    <ul class="list-unstyled small text-secondary">
+                        <li><i class="fa-solid fa-phone me-2 text-danger"></i> 975927108</li>
+                        <li><i class="fa-solid fa-envelope me-2 text-danger"></i> inversiones.hasbun.sicuani@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Atención</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="garantia.html" class="text-secondary text-decoration-none hover-white">Garantía</a></li>
+                        <li><a href="servicios.html" class="text-secondary text-decoration-none hover-white">Soporte</a></li>
+                        <li><a href="libro-reclamaciones.html" class="text-secondary text-decoration-none hover-white">Libro de Reclamaciones</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Síguenos</h5>
+                    <div class="d-flex gap-3 fs-5">
+                        <a href="LINK_FACEBOOK" target="_blank" class="text-secondary hover-primary"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="LINK_INSTAGRAM" target="_blank" class="text-secondary hover-primary"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="LINK_TIKTOK" target="_blank" class="text-secondary hover-primary"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="LINK_LINKEDIN" target="_blank" class="text-secondary hover-primary"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-4 mt-4 border-top border-secondary small text-secondary">© 2025 Inversiones Hasbun SRL. Todos los derechos reservados.</div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/51975927108" class="whatsapp-float position-fixed bottom-0 end-0 m-4 btn btn-success rounded-pill fw-bold shadow" target="_blank"><i class="fa-brands fa-whatsapp fs-5 align-middle me-1"></i> WhatsApp</a>
+
+    <div class="modal fade" id="modalCarrito" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title fw-bold"><i class="bx bxs-cart"></i> Mi Carrito</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <table class="table table-striped mb-0 align-middle">
+                        <thead class="table-light small">
+                            <tr><th>Img</th><th>Prod.</th><th>Precio</th><th>Cant.</th><th></th></tr>
+                        </thead>
+                        <tbody id="lista-carrito"></tbody>
+                    </table>
+                </div>
+                <div class="modal-footer justify-content-between">
+                    <h5 class="fw-bold m-0">Total: <span id="total-carrito" class="text-danger">S/ 0.00</span></h5>
+                    <button type="button" class="btn btn-success rounded-pill fw-bold px-4" onclick="enviarPedidoWhatsApp()"><i class="bx bxl-whatsapp"></i> Finalizar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/carrito.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impresoras - Inversiones Hasbun</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ec72aeb094.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="fixed-top shadow-sm">
+        <div class="bg-dark text-white py-1 small">
+            <div class="container d-flex justify-content-between align-items-center">
+                <span><i class="fa-solid fa-location-dot text-danger"></i> JR Garcilaso de la Vega 123</span>
+                <span class="d-none d-md-block">inversiones.hasbun.sicuani@gmail.com</span>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.png" alt="Logo" style="height: 45px;">
+                    <div style="line-height: 1.1;"><h1 class="h6 m-0 fw-bold text-dark">Inversiones Hasbun</h1></div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto align-items-center gap-3">
+                        <li class="nav-item"><a class="nav-link fw-bold" href="index.html">INICIO</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold active" href="equipos.html">EQUIPOS</a></li>
+                        <li class="nav-item position-relative">
+                            <a href="#" class="btn btn-danger rounded-pill px-3 py-1 d-flex align-items-center gap-2" data-bs-toggle="modal" data-bs-target="#modalCarrito" onclick="mostrarCarrito()">
+                                <i class="bx bx-cart"></i> Carrito
+                                <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark border border-white" style="display:none; font-size: 0.7rem;">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mt-5 pt-4">
+
+        <section class="bg-editorial text-white py-5 mb-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <span class="badge bg-danger mb-2">NOVEDAD 2025</span>
+                        <h1 class="display-3 font-serif fst-italic">Impresión sin límites.</h1>
+                        <p class="lead text-light opacity-75">Olvídate de los cartuchos. Descubre la revolución EcoTank y ahorra hasta un 90% en costos de impresión.</p>
+                    </div>
+                    <div class="col-lg-6 text-center">
+                        <img src="img/impresora.png" class="img-fluid drop-shadow" style="max-height: 350px;" alt="Impresora Portada">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container mb-5">
+            
+            <div class="row g-4 mb-5">
+                
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm h-100 cover-product overflow-hidden">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-6 p-4 d-flex align-items-center justify-content-center bg-white">
+                                <img src="img/impresora.png" class="img-fluid" alt="Epson L3250">
+                            </div>
+                            <div class="col-md-6 p-5 d-flex flex-column justify-content-center">
+                                <span class="text-uppercase text-danger fw-bold small ls-1">La más vendida</span>
+                                <h2 class="font-serif display-6 mt-2">Epson EcoTank L3250</h2>
+                                <p class="text-muted">Multifuncional inalámbrica 3 en 1. Imprime miles de páginas con una sola carga de tinta. Ideal para familias y estudiantes.</p>
+                                <div class="d-flex align-items-center gap-3 mt-3">
+                                    <span class="price-tag">S/ 780.00</span>
+                                </div>
+                                <button class="btn btn-dark rounded-0 mt-3 py-2" onclick="agregarAlCarrito('imp01', 'Epson L3250 WiFi', 780, 'img/impresora.png')">
+                                    AÑADIR AL CARRITO <i class="bx bx-right-arrow-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="h-100 bg-light p-4 rounded-3">
+                        <h4 class="font-serif border-bottom border-dark pb-2 mb-4">Top Selecciones</h4>
+                        
+                        <div class="d-flex align-items-center mb-4 pb-4 border-bottom">
+                            <img src="img/impresora.png" width="80" class="me-3 bg-white p-1 rounded" alt="Canon">
+                            <div>
+                                <h6 class="fw-bold m-0">Canon G3110</h6>
+                                <p class="small text-muted m-0">Sistema continuo de fábrica</p>
+                                <div class="d-flex justify-content-between align-items-center mt-1">
+                                    <span class="fw-bold text-danger">S/ 650</span>
+                                    <button class="btn btn-sm btn-outline-dark rounded-circle" onclick="agregarAlCarrito('imp02', 'Canon G3110', 650, 'img/impresora.png')"><i class="bx bx-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-4 pb-4 border-bottom">
+                            <img src="img/impresora.png" width="80" class="me-3 bg-white p-1 rounded" alt="Tinta">
+                            <div>
+                                <h6 class="fw-bold m-0">Kit Tinta Epson 544</h6>
+                                <p class="small text-muted m-0">Pack de 4 colores originales</p>
+                                <div class="d-flex justify-content-between align-items-center mt-1">
+                                    <span class="fw-bold text-danger">S/ 120</span>
+                                    <button class="btn btn-sm btn-outline-dark rounded-circle" onclick="agregarAlCarrito('tint01', 'Kit Tinta Epson 544', 120, 'img/tinta.png')"><i class="bx bx-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                         <div class="bg-dark text-white p-3 text-center rounded">
+                            <p class="small m-0">¿Necesitas instalación?</p>
+                            <a href="servicios.html" class="text-white fw-bold text-decoration-underline font-serif">Contactar soporte</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-12">
+                    <div class="card bg-light border-0 overflow-hidden shadow-sm">
+                        <div class="row g-0 align-items-center flex-row-reverse">
+                            <div class="col-md-5">
+                                <img src="img/impresora.png" class="img-fluid w-100" style="object-fit: cover; height: 300px;" alt="HP Laser">
+                            </div>
+                            <div class="col-md-7 p-5">
+                                <span class="badge bg-secondary mb-2">EMPRESAS</span>
+                                <h2 class="font-serif display-5">Potencia Láser HP</h2>
+                                <p class="lead">HP LaserJet Pro M404n. Velocidad y seguridad para tu negocio.</p>
+                                <div class="d-flex align-items-center gap-4">
+                                    <h3 class="m-0 fw-bold">S/ 1,250</h3>
+                                    <button class="btn btn-outline-dark rounded-pill px-4" onclick="agregarAlCarrito('imp03', 'HP LaserJet Pro', 1250, 'img/impresora.png')">
+                                        Comprar Ahora
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 text-center mb-3">
+                    <h3 class="font-serif fst-italic">Accesorios y Papel</h3>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 text-center p-3 hover-card">
+                        <img src="img/impresora.png" class="mx-auto d-block mb-3" height="150" alt="Papel">
+                        <h6 class="fw-bold">Papel Bond A4 75g (Millar)</h6>
+                        <p class="text-danger fw-bold">S/ 28.00</p>
+                        <button class="btn btn-dark w-100 btn-sm" onclick="agregarAlCarrito('pap01', 'Papel Bond A4 Millar', 28, 'img/papel.png')">Agregar</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 text-center p-3 hover-card">
+                        <img src="img/impresora.png" class="mx-auto d-block mb-3" height="150" alt="Papel Foto">
+                        <h6 class="fw-bold">Papel Fotográfico Glossy</h6>
+                        <p class="text-danger fw-bold">S/ 35.00</p>
+                        <button class="btn btn-dark w-100 btn-sm" onclick="agregarAlCarrito('pap02', 'Papel Foto Glossy', 35, 'img/papel.png')">Agregar</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 text-center p-3 hover-card">
+                        <img src="img/impresora.png" class="mx-auto d-block mb-3" height="150" alt="Cable USB">
+                        <h6 class="fw-bold">Cable USB Impresora 3m</h6>
+                        <p class="text-danger fw-bold">S/ 15.00</p>
+                        <button class="btn btn-dark w-100 btn-sm" onclick="agregarAlCarrito('cab01', 'Cable USB Impresora', 15, 'img/cable.png')">Agregar</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container text-center">
+            <p class="small m-0">© 2025 Inversiones Hasbun SRL</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modalCarrito" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title fw-bold">Mi Carrito</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <table class="table table-striped mb-0 align-middle">
+                        <tbody id="lista-carrito"></tbody>
+                    </table>
+                </div>
+                <div class="modal-footer justify-content-between">
+                    <span id="total-carrito" class="fw-bold text-danger">S/ 0.00</span>
+                    <button type="button" class="btn btn-success btn-sm" onclick="enviarPedidoWhatsApp()">Pedir</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/carrito.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Laptops - Inversiones Hasbun</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ec72aeb094.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="fixed-top shadow-sm">
+        <div class="bg-dark text-white py-1 small">
+            <div class="container d-flex justify-content-between align-items-center flex-column flex-md-row">
+                <div class="d-flex gap-3 align-items-center">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Inversiones+Hasbun+SRL+Sicuani"
+                        target="_blank"
+                        class="text-white text-decoration-none d-flex align-items-center gap-1 hover-primary"><i
+                            class="fa-solid fa-location-dot text-danger"></i> JR Garcilaso de la Vega 123</a>
+                    <span class="d-none d-md-inline">|</span>
+                    <a href="mailto:inversiones.hasbun.sicuani@gmail.com"
+                        class="text-white text-decoration-none d-none d-md-block hover-primary">inversiones.hasbun.sicuani@gmail.com</a>
+                </div>
+                <div class="d-flex gap-3 mt-1 mt-md-0">
+                    <a href="https://www.facebook.com/InversionesHasbun" target="_blank" class="text-white hover-primary"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/inversiones_hasbun/" target="_blank" class="text-white hover-primary"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@inversiones_hasbun?is_from_webapp=1&sender_device=pc" target="_blank" class="text-white hover-primary"><i
+                            class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.linkedin.com/in/wendolyn-hasbun-butrica-1aa47322?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="text-white hover-primary"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.png" alt="Logo" style="height: 45px; width: auto;">
+                    <div style="line-height: 1.1;">
+                        <h1 class="h6 m-0 fw-bold text-dark">Inversiones Hasbun</h1><small class="text-muted"
+                            style="font-size: 0.7rem;">Soluciones Informáticas</small>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto align-items-center gap-3 mt-3 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link fw-bold" href="index.html">INICIO</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold active" href="equipos.html">EQUIPOS</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="seguridad.html">SEGURIDAD</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="servicios.html">SERVICIOS</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="marketing.html">MARKETING</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="diseño.html">DISEÑO</a></li>
+                        <li class="nav-item"><a href="#carrito"
+                                class="btn btn-danger rounded-pill px-3 py-1 d-flex align-items-center gap-2"
+                                style="font-size: 0.9rem;"><i class="bx bx-cart"></i> Carrito</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="py-5 bg-light">
+        <div class="container">
+
+            <div class="mb-5 text-center">
+                <nav aria-label="breadcrumb" class="d-flex justify-content-center">
+                    <ol class="breadcrumb small">
+                        <li class="breadcrumb-item"><a href="index.html"
+                                class="text-decoration-none text-secondary">Inicio</a></li>
+                        <li class="breadcrumb-item"><a href="equipos.html"
+                                class="text-decoration-none text-secondary">Equipos</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Laptops</li>
+                    </ol>
+                </nav>
+                <h2 class="fw-bold display-6">Catálogo de Laptops</h2>
+                <p class="text-muted">Encuentra el equipo ideal según tu perfil</p>
+            </div>
+
+            <ul class="nav nav-pills justify-content-center mb-5 gap-2" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active rounded-pill px-4 fw-bold shadow-sm" id="pills-estudiante-tab"
+                        data-bs-toggle="pill" data-bs-target="#pills-estudiante" type="button" role="tab">🎓
+                        Estudiantes</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4 fw-bold shadow-sm" id="pills-profesional-tab"
+                        data-bs-toggle="pill" data-bs-target="#pills-profesional" type="button" role="tab">💼
+                        Profesionales</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-4 fw-bold shadow-sm" id="pills-gamer-tab"
+                        data-bs-toggle="pill" data-bs-target="#pills-gamer" type="button" role="tab">🎮 Gamer</button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="pills-tabContent">
+
+                <div class="tab-pane fade show active" id="pills-estudiante" role="tabpanel">
+
+                    <div class="row g-4">
+
+                        <div class="col-lg-6">
+
+                            <div
+                                class="d-flex align-items-center gap-3 p-3 mb-4 bg-white rounded-3 shadow-sm border-start border-4 border-info">
+                                <div class="bg-info bg-opacity-10 text-info rounded-circle p-3 d-flex align-items-center justify-content-center"
+                                    style="width: 50px; height: 50px;">
+                                    <i class="bx bxs-school fs-4"></i>
+                                </div>
+                                <div>
+                                    <h3 class="h6 fw-bold m-0 text-dark">Para Escolares</h3>
+                                    <small class="text-muted">Navegación, Zoom, Office y Tareas.</small>
+                                </div>
+                            </div>
+
+                            <div class="card border-0 shadow-sm hover-card mb-3">
+                                <div class="row g-0 align-items-center">
+                                    <div class="col-4 text-center">
+                                        <img src="img/laptop.png" class="img-fluid p-2" alt="Laptop"
+                                            style="max-height: 120px;">
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="card-body py-2 pe-3">
+                                            <div class="mb-1">
+                                                <span class="badge bg-light text-dark border me-1"
+                                                    style="font-size: 0.6rem;">BÁSICA</span>
+                                                <span class="badge bg-light text-dark border"
+                                                    style="font-size: 0.6rem;">ZOOM</span>
+                                            </div>
+                                            <h6 class="fw-bold m-0">Lenovo IdeaPad 3</h6>
+                                            <ul class="list-unstyled small text-secondary mb-2 mt-1"
+                                                style="font-size: 0.8rem;">
+                                                <li><i class="bx bx-chip"></i> Core i3 / Ryzen 3</li>
+                                                <li><i class="bx bx-hdd"></i> 256GB SSD / 8GB RAM</li>
+                                            </ul>
+                                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                                <span class="text-danger fw-bold fs-5">S/ 1,599</span>
+                                                <a href="https://wa.me/51975927108?text=Info%20Lenovo%20Colegio"
+                                                    target="_blank"
+                                                    class="btn btn-sm btn-dark rounded-pill px-3">Ver</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card border-0 shadow-sm hover-card mb-3">
+                                <div class="row g-0 align-items-center">
+                                    <div class="col-4 text-center">
+                                        <img src="img/laptop1.avif" class="img-fluid p-2" alt="Laptop"
+                                            style="max-height: 120px;">
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="card-body py-2 pe-3">
+                                            <div class="mb-1">
+                                                <span class="badge bg-light text-dark border me-1"
+                                                    style="font-size: 0.6rem;">ECONÓMICA</span>
+                                                <span class="badge bg-light text-dark border"
+                                                    style="font-size: 0.6rem;">TAREAS</span>
+                                            </div>
+                                            <h6 class="fw-bold m-0">HP 14 Series</h6>
+                                            <ul class="list-unstyled small text-secondary mb-2 mt-1"
+                                                style="font-size: 0.8rem;">
+                                                <li><i class="bx bx-chip"></i> Intel Celeron</li>
+                                                <li><i class="bx bx-hdd"></i> 256GB SSD / 4GB RAM</li>
+                                            </ul>
+                                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                                <span class="text-danger fw-bold fs-5">S/ 1,200</span>
+                                                <a href="https://wa.me/51975927108?text=Info%20HP%20Colegio"
+                                                    target="_blank"
+                                                    class="btn btn-sm btn-dark rounded-pill px-3">Ver</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+
+                            <div
+                                class="d-flex align-items-center gap-3 p-3 mb-4 bg-white rounded-3 shadow-sm border-start border-4 border-danger">
+                                <div class="bg-danger bg-opacity-10 text-danger rounded-circle p-3 d-flex align-items-center justify-content-center"
+                                    style="width: 50px; height: 50px;">
+                                    <i class="bx bxs-graduation fs-4"></i>
+                                </div>
+                                <div>
+                                    <h3 class="h6 fw-bold m-0 text-dark">Superior (Univ. / Inst.)</h3>
+                                    <small class="text-muted">Ingeniería, Arquitectura y Administración.</small>
+                                </div>
+                            </div>
+
+                            <div class="card border-0 shadow-sm hover-card mb-3">
+                                <div class="row g-0 align-items-center">
+                                    <div class="col-4 text-center">
+                                        <img src="img/laptop.png" class="img-fluid p-2" alt="Laptop"
+                                            style="max-height: 120px;">
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="card-body py-2 pe-3">
+                                            <div class="mb-1">
+                                                <span class="badge bg-secondary me-1"
+                                                    style="font-size: 0.6rem;">ADMINISTRACIÓN</span>
+                                                <span class="badge bg-secondary"
+                                                    style="font-size: 0.6rem;">DERECHO</span>
+                                            </div>
+                                            <h6 class="fw-bold m-0">Asus Vivobook 15</h6>
+                                            <ul class="list-unstyled small text-secondary mb-2 mt-1"
+                                                style="font-size: 0.8rem;">
+                                                <li><i class="bx bx-chip"></i> Core i5 / Ryzen 5</li>
+                                                <li><i class="bx bx-memory-card"></i> 8GB RAM / 512GB</li>
+                                            </ul>
+                                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                                <span class="text-danger fw-bold fs-5">S/ 2,100</span>
+                                                <a href="https://wa.me/51975927108?text=Info%20Vivobook" target="_blank"
+                                                    class="btn btn-sm btn-dark rounded-pill px-3">Ver</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div
+                                class="card border border-danger border-opacity-25 shadow-sm hover-card mb-3 bg-white position-relative overflow-hidden">
+                                <div class="position-absolute top-0 end-0 bg-danger text-white px-2 py-1 small rounded-bottom-start"
+                                    style="font-size: 0.6rem; font-weight: bold;">POTENTE</div>
+
+                                <div class="row g-0 align-items-center">
+                                    <div class="col-4 text-center">
+                                        <img src="img/laptop1.avif" class="img-fluid p-2" alt="Laptop"
+                                            style="max-height: 120px;">
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="card-body py-2 pe-3">
+                                            <div class="mb-1">
+                                                <span class="badge bg-danger me-1"
+                                                    style="font-size: 0.6rem;">INGENIERÍA</span>
+                                                <span class="badge bg-dark" style="font-size: 0.6rem;">GAMING</span>
+                                            </div>
+                                            <h6 class="fw-bold m-0 text-danger">HP Victus Gaming</h6>
+                                            <ul class="list-unstyled small text-secondary mb-2 mt-1"
+                                                style="font-size: 0.8rem;">
+                                                <li><i class="bx bx-chip"></i> Core i5 Serie H / RTX 3050</li>
+                                                <li><i class="bx bx-wind"></i> Doble Ventilación</li>
+                                            </ul>
+                                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                                <span class="text-danger fw-bold fs-5">S/ 3,400</span>
+                                                <a href="https://wa.me/51975927108?text=Info%20Victus" target="_blank"
+                                                    class="btn btn-sm btn-danger rounded-pill px-3">Ver</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="pills-profesional" role="tabpanel">
+
+                    <div
+                        class="d-flex align-items-center gap-3 p-3 mb-4 bg-white rounded-3 shadow-sm border-start border-4 border-dark">
+                        <div class="bg-dark bg-opacity-10 text-dark rounded-circle p-3 d-flex align-items-center justify-content-center"
+                            style="width: 50px; height: 50px;">
+                            <i class="bx bxs-briefcase fs-4"></i>
+                        </div>
+                        <div>
+                            <h3 class="h6 fw-bold m-0 text-dark">Empresarial y Diseño</h3>
+                            <small class="text-muted">Portabilidad para ejecutivos y potencia para
+                                arquitectos/diseñadores.</small>
+                        </div>
+                    </div>
+
+                    <div class="row g-4">
+
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm hover-card h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <span class="badge bg-secondary">OFICINA / VENTAS</span>
+                                        <small class="text-success fw-bold"><i class="bx bxs-battery-charging"></i>
+                                            Larga Duración</small>
+                                    </div>
+                                    <div class="text-center mb-3">
+                                        <img src="img/laptop.png" class="img-fluid"
+                                            style="height: 160px; object-fit: contain;">
+                                    </div>
+                                    <h5 class="card-title fw-bold">Asus ZenBook 14</h5>
+                                    <p class="text-muted small">Ultraligera, elegante y rápida. Perfecta para llevar a
+                                        reuniones.</p>
+                                    <ul class="list-unstyled small text-secondary bg-light p-2 rounded">
+                                        <li><i class="bx bx-check text-dark"></i> Intel Core i5 Evo (12va Gen)</li>
+                                        <li><i class="bx bx-check text-dark"></i> 16GB RAM / 512GB SSD</li>
+                                        <li><i class="bx bx-check text-dark"></i> Pantalla OLED (Colores vivos)</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <span class="h5 fw-bold text-danger m-0">S/ 3,200</span>
+                                        <a href="https://wa.me/51975927108?text=Info%20Zenbook" target="_blank"
+                                            class="btn btn-outline-dark rounded-pill btn-sm px-3">Cotizar</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card border border-dark border-opacity-25 shadow-sm hover-card h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <span class="badge bg-dark">ARQUITECTURA</span>
+                                        <small class="text-muted"><i class="bx bx-layer"></i> Renderizado</small>
+                                    </div>
+                                    <div class="text-center mb-3">
+                                        <img src="img/laptop1.avif" class="img-fluid"
+                                            style="height: 160px; object-fit: contain;">
+                                    </div>
+                                    <h5 class="card-title fw-bold">Lenovo Legion Pro</h5>
+                                    <p class="text-muted small">Potencia gráfica para AutoCAD, Revit, Lumion y Adobe
+                                        Suite.</p>
+                                    <ul class="list-unstyled small text-secondary bg-light p-2 rounded">
+                                        <li><i class="bx bx-check text-dark"></i> Ryzen 7 / Core i7</li>
+                                        <li><i class="bx bx-check text-dark"></i> Tarjeta Video RTX 4060 8GB</li>
+                                        <li><i class="bx bx-check text-dark"></i> 32GB RAM (Expandible)</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <span class="h5 fw-bold text-danger m-0">S/ 5,800</span>
+                                        <a href="https://wa.me/51975927108?text=Info%20Legion%20Pro" target="_blank"
+                                            class="btn btn-dark rounded-pill btn-sm px-3">Cotizar</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="pills-gamer" role="tabpanel">
+
+                    <div
+                        class="d-flex align-items-center gap-3 p-3 mb-4 bg-white rounded-3 shadow-sm border-start border-4 border-danger">
+                        <div class="bg-danger bg-opacity-10 text-danger rounded-circle p-3 d-flex align-items-center justify-content-center"
+                            style="width: 50px; height: 50px;">
+                            <i class="bx bxs-joystick fs-4"></i>
+                        </div>
+                        <div>
+                            <h3 class="h6 fw-bold m-0 text-dark">Zona Gamer</h3>
+                            <small class="text-muted">Altos FPS, pantallas rápidas y refrigeración avanzada.</small>
+                        </div>
+                    </div>
+
+                    <div class="row g-4">
+
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm hover-card h-100">
+                                <div class="card-body">
+                                    <div class="mb-2">
+                                        <span class="badge bg-danger">GAMING DE ENTRADA</span>
+                                    </div>
+                                    <div class="text-center mb-3 position-relative">
+                                        <img src="img/laptop1.avif" class="img-fluid"
+                                            style="height: 170px; object-fit: contain;">
+                                    </div>
+                                    <h5 class="card-title fw-bold">HP Victus 15</h5>
+                                    <ul class="list-unstyled small text-secondary">
+                                        <li class="mb-1 d-flex align-items-center gap-2"><i
+                                                class="bx bx-microchip text-danger"></i> RTX 3050 4GB</li>
+                                        <li class="mb-1 d-flex align-items-center gap-2"><i
+                                                class="bx bx-chip text-danger"></i> Core i5-12450H</li>
+                                        <li class="mb-1 d-flex align-items-center gap-2"><i
+                                                class="bx bx-tv text-danger"></i> Pantalla 144Hz</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                                        <div>
+                                            <span class="d-block text-muted text-decoration-line-through small"
+                                                style="font-size: 0.8rem;">S/ 3,800</span>
+                                            <span class="h5 fw-bold text-danger m-0">S/ 3,499</span>
+                                        </div>
+                                        <a href="https://wa.me/51975927108?text=Info%20Victus%20Gamer" target="_blank"
+                                            class="btn btn-outline-danger rounded-pill btn-sm px-4">Ver más</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card border border-2 border-danger shadow h-100 position-relative">
+                                <div class="badge bg-danger position-absolute top-0 end-0 m-3 shadow">TOP VENTAS</div>
+                                <div class="card-body">
+                                    <div class="mb-2">
+                                        <span class="badge bg-dark">HARDCORE GAMING</span>
+                                        <span class="badge bg-warning text-dark text-warning"><i
+                                                class="bx bxs-star"></i> RGB</span>
+                                    </div>
+                                    <div class="text-center mb-3">
+                                        <img src="img/laptop.png" class="img-fluid"
+                                            style="height: 170px; object-fit: contain;">
+                                    </div>
+                                    <h5 class="card-title fw-bold text-danger">MSI Katana / Cyborg</h5>
+                                    <ul class="list-unstyled small text-secondary">
+                                        <li class="mb-1 d-flex align-items-center gap-2"><i
+                                                class="bx bx-microchip text-danger"></i> <strong>RTX 4060 8GB</strong>
+                                        </li>
+                                        <li class="mb-1 d-flex align-items-center gap-2"><i
+                                                class="bx bx-chip text-danger"></i> Core i7-12650H</li>
+                                        <li class="mb-1 d-flex align-items-center gap-2"><i
+                                                class="bx bx-tv text-danger"></i> 144Hz IPS Level</li>
+                                    </ul>
+                                    <div
+                                        class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top border-danger border-opacity-25">
+                                        <span class="h4 fw-bold text-dark m-0">S/ 4,500</span>
+                                        <a href="https://wa.me/51975927108?text=Info%20MSI%20Katana" target="_blank"
+                                            class="btn btn-danger rounded-pill px-4 shadow-sm">Lo quiero</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Hasbun</h5>
+                    <p class="small text-secondary">Soluciones integrales.</p>
+                    <p class="small"><strong>RUC:</strong> 20489990181</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Contacto</h5>
+                    <ul class="list-unstyled small text-secondary">
+                        <li><i class="fa-solid fa-phone me-2 text-danger"></i> 975927108</li>
+                        <li><i class="fa-solid fa-envelope me-2 text-danger"></i> inversiones.hasbun.sicuani@gmail.com
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Atención</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="garantia.html" class="text-secondary text-decoration-none hover-white">Garantía</a>
+                        </li>
+                        <li><a href="servicios.html" class="text-secondary text-decoration-none hover-white">Soporte</a>
+                        </li>
+                        <li><a href="libro-reclamaciones.html"
+                                class="text-secondary text-decoration-none hover-white">Libro de Reclamaciones</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-bold mb-3 border-bottom border-danger d-inline-block pb-1">Síguenos</h5>
+                    <div class="d-flex gap-3 fs-5">
+                        <a href="https://www.facebook.com/InversionesHasbun" target="_blank" class="text-secondary hover-primary"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/inversiones_hasbun/" target="_blank" class="text-secondary hover-primary"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@inversiones_hasbun?is_from_webapp=1&sender_device=pc" target="_blank" class="text-secondary hover-primary"><i
+                                class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/in/wendolyn-hasbun-butrica-1aa47322?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="text-secondary hover-primary"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-4 mt-4 border-top border-secondary small text-secondary">© 2025 Inversiones
+                Hasbun SRL. Todos los derechos reservados.</div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/51975927108"
+        class="whatsapp-float position-fixed bottom-0 end-0 m-4 btn btn-success rounded-pill fw-bold shadow"
+        target="_blank"><i class="fa-brands fa-whatsapp fs-5 align-middle me-1"></i> WhatsApp</a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
